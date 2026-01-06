@@ -1,0 +1,5 @@
+- making a password manager
+- the person enters the name of the website
+- the person enters the password or generates the password
+- then the data is updated to a fil preferably a csv a file which can be accssed
+- creation of pop-ups and message boxes
